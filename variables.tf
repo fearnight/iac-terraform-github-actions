@@ -56,6 +56,11 @@ variable "app_services" {
       include_special  = true
       pet_prefix_words = 2
     }
+    frontend = {
+      password_length  = 16
+      include_special  = false
+      pet_prefix_words = 1
+    }
     worker = {
       password_length  = 32
       include_special  = true
